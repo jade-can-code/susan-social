@@ -10,7 +10,7 @@ The pipeline makes posts; you make it smarter each week. Your rules are what tur
 
 ## Read first
 
-From `.claude/skills/susan-social/`: `lessons.md`, `learnings.md`, `brand/goals-and-success.md` (their KPIs and their own words about success), `brand/rhythm.md`, `brand/platforms-and-connections.md`.
+From `.claude/skills/susan-social/`: `lessons.md`, `learnings.md`, `brand/goals-and-success.md` (their KPIs and their own words about success), `brand/year-plan.md`, the target rules in `SKILL.md`, `brand/rhythm.md`, `brand/platforms-and-connections.md`.
 
 ## Period
 
@@ -29,6 +29,10 @@ Never give the owner tasks or questions on report day. Anything you need goes in
 ## 2. Measure what they said matters
 
 Report against the KPIs and targets in `goals-and-success.md`, not vanity numbers they said don't matter. Saves and shares usually signal intent better than likes.
+
+- **Always show a target's status.** A "Starter guess" is never reported as a missed goal.
+- **After the first full month,** suggest a new target from their real numbers and show the sum in one line. It goes on the "For next work day" list; only their yes changes the brand file.
+- **No target?** Report whether the planned posts went out, and any enquiries, calls or sales they've told you about.
 
 ## 3. Find the rules
 

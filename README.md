@@ -1,6 +1,6 @@
 # Susan Social
 
-**A specialist social media team for Claude Code.** Susan Social interviews you about your business, sets itself up around your brand, and then runs a weekly content pipeline with one specialist agent per job: research, planning, writing, design, video, scheduling, reporting and community engagement.
+**A specialist social media team for Claude Code.** Susan Social interviews you about your business, sets itself up around your brand, and then plans your month and builds each week with one specialist agent per job: research, planning, writing, design, video, scheduling, reporting and community engagement.
 
 Built by [The Vine System](https://thevinesystem.com). MIT licensed.
 
@@ -11,7 +11,7 @@ Built by [The Vine System](https://thevinesystem.com). MIT licensed.
 | Agent | Job |
 |---|---|
 | `susan-researcher` | Finds what's working in your niche this week: hooks, formats, trends, competitor ads |
-| `susan-strategist` | Turns research and your real results into a weekly content calendar |
+| `susan-strategist` | Turns research and your real results into a monthly plan you approve |
 | `susan-copywriter` | Writes every caption, script, carousel and thread in your voice |
 | `susan-designer` | Builds graphics in Canva from your own templates and photos |
 | `susan-video-creator` | Turns scripts into shot lists and edit notes you (or an editor) can follow |
@@ -22,7 +22,8 @@ Built by [The Vine System](https://thevinesystem.com). MIT licensed.
 | Command | When |
 |---|---|
 | `/susan-setup` | Once, at the start. The interview (quick or full). Re-run or deepen any section later |
-| `/susan-week` | Your approval day. Builds next week and stops for your approval |
+| `/susan-month` | Once a month. Shows you a month of ideas to approve, decline or edit, then locks it |
+| `/susan-week` | Your approval day. Builds next week from your locked month and stops for your approval |
 | `/susan-week approve` | After you approve. Schedules the approved posts |
 | `/susan-review` | Your report day. Report-only |
 | `/susan-engage` | Your engagement days. Comment drafts for you to post |
@@ -47,15 +48,30 @@ You need [Claude Code](https://claude.com/claude-code) (desktop app or terminal)
 
 When the interview finishes, Susan writes your brand files, gives you a personal guide for connecting your channels, and suggests a weekly rhythm.
 
+## How the monthly plan works
+
+1. Susan suggests an opening and an idea for each of *your* posting days. Days you're unsure about get optional extras.
+2. You choose **Approve**, **Decline** or **Edit** for each day, on a private page or in the chat.
+3. You submit, and the month locks. Susan can't change a day you approved.
+4. Declined and edited days come back as new versions for a quick yes.
+
+Your first plan covers the rest of the current month, so you can start posting soon. After that, Susan plans ahead (2 weeks by default).
+
+**Goals are optional.** Not sure of your numbers yet? Say so. Susan starts with a small "starter guess", or no target at all, and adjusts it once you have real results.
+
 ## How a week works (default rhythm, yours to change in setup)
 
 | Day | What happens | Your part |
 |---|---|---|
 | Mon, Tue, Thu | `/susan-engage` | Post the comments you like (about 2 minutes each) |
-| Wed | `/susan-week`, then `/susan-week approve` | Approve, change or drop each post for next week |
+| Wed | `/susan-week`, then `/susan-week approve` | Approve, change or drop each finished post for next week |
 | Fri 09:00 | `/susan-review` | Read the report. No tasks |
 
 Once posts are on a scheduler (Buffer, Meta Business Suite, TikTok Studio and so on), they go out from that service's servers. Your computer can be asleep.
+
+## Working with several clients
+
+Make **one private copy of Susan for each client**, each in its own folder. Susan remembers one business per copy, so sharing a copy would mix up their brands. Inside one client's folder, you can open as many chats as you like.
 
 ## What it costs
 
@@ -66,14 +82,14 @@ Susan Social is free. You may choose to use paid services alongside it (a paid C
 ```
 .claude/
   agents/            the eight specialist agents
-  commands/          /susan-setup, /susan-week, /susan-review, /susan-engage
+  commands/          /susan-setup, /susan-month, /susan-week, /susan-review, /susan-engage
   skills/
     susan-social/    the operating manual, guardrails and your brand files
       brand/         filled in by /susan-setup
       lessons.md     your corrections (always win)
       learnings.md   what your real results say works
     susan-*/         the specialist skills
-content/             created as you go: research, weekly posts, reports, engagement
+content/             created as you go: research, monthly plans, weekly posts, reports, engagement
 ```
 
 ## Credits and licence

@@ -10,9 +10,13 @@ Filled in by `/susan-setup` (What success looks like, and Budget).
 - What would make them stop using Susan: [fill in]
 
 ## KPIs
-| KPI | Why it matters | Baseline | Baseline confirmed or estimate? | 90-day target |
-|---|---|---|---|---|
-| [fill in] | | | | |
+| KPI | Why it matters | Baseline | Baseline confirmed or estimate? | Target | Status |
+|---|---|---|---|---|---|
+| [fill in] | | | | | |
+
+**Status:** Starter guess, Agreed or Tracking only. A blank target is fine.
+
+- **Revenue:** [fill in] (track it / not sure yet / rather not say). If it isn't tracked, count enquiries, calls booked and sales made instead.
 
 Numbers that don't matter to them: [fill in]
 

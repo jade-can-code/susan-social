@@ -14,6 +14,8 @@ From `.claude/skills/susan-social/`: `lessons.md`, `SKILL.md` (guardrails and co
 
 ## Stage 5: the approval pack → `content/weekly/<monday>/posting-pack.md`
 
+**Only posts from a locked month** (`content/monthly/<yyyy-mm>/locked.json`), plus optional extras they picked. If a post no longer matches the opening or idea they approved, say so on its decision line. Never schedule from a month that isn't locked.
+
 1. Check every post file against the guardrails. Fix what you can; list what you can't.
 2. **Keep the pack short.** For each post, in calendar order, show only: when and where (owner's timezone), the post itself (the words, and the image or video file if there is one), one line on anything that needs a decision, and `Decision: approve / change / drop`. No introductions, tables of checks or background. Show **one version of each post**: pick the one that needs the least checking, and keep any alternative in the notes.
 3. Everything else goes in `content/weekly/<monday>/posting-notes.md`: alt text, production notes, what was checked or changed, sources, optional extras and longer explanations. Link to it once at the end of the pack.

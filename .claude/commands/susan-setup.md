@@ -55,7 +55,7 @@ Ask these in 6 rounds (AskUserQuestion where marked ◆). Then fill every brand 
 **Round 3: channels and content**
 8. ◆ Which platforms (multi-select), with handles.
 9. ◆ What do you already have? Accounts that are live, photos or videos you can use, Canva, or none of these yet. (Save the answers in `platforms-and-connections.md` and `brand-kit.md`.)
-10. ◆ Posts per week in total (3 / 5 / 7), and ◆ are you happy on camera (yes / sometimes / no)?
+10. ◆ Which days do you want to post, and how many posts on each? Mark any day "maybe". ◆ Are you happy on camera (yes / sometimes / no)?
 11. ◆ Budget for tools (free only / up to $20 a month / up to $50 a month / more).
 
 **Round 4: voice**
@@ -70,7 +70,7 @@ Ask these in 6 rounds (AskUserQuestion where marked ◆). Then fill every brand 
 14. Brand colors and fonts, or "use my Canva Brand Kit", or "none yet".
 15. Claims you must never make, and whether your industry is regulated (finance, health, legal, employment and recruitment, other).
 
-**Quick defaults** (all marked `(default)` in the brand files and listed in `setup-progress.md`): 50/30/20 mix; approval Wednesday, report Friday 09:00, engagement Monday, Tuesday and Thursday; their stated timezone; the owner approves alone; 3 engagement posts per platform per run on the platforms they post on, free methods only; AI imagery for backgrounds and objects only; no scheduler connected yet (manual upload list).
+**Quick defaults** (all marked `(default)` in the brand files and listed in `setup-progress.md`): 50/30/20 mix; plan 2 weeks ahead; no promo dates ("none yet" in `year-plan.md`); no follower or revenue target, tracking only whether planned posts go out, unless they gave a number; approval Wednesday, report Friday 09:00, engagement Monday, Tuesday and Thursday; their stated timezone; the owner approves alone; 3 engagement posts per platform per run on the platforms they post on, free methods only; AI imagery for backgrounds and objects only; no scheduler connected yet (manual upload list).
 
 ## Full setup: the sections
 
@@ -87,11 +87,13 @@ Each section names the brand file it writes to.
 ### 2. What success looks like → `brand/goals-and-success.md`
 **The most important section.** Ask, in their words:
 - What would make the next 90 days a win? And the next 12 months?
+- ◆ Do you have a follower goal? (Yes: ___ / I'm not sure yet / I don't want one)
+- ◆ Do you want to track revenue? (Yes / I'm not sure yet / I'd rather not say)
 - ◆ What should social media *do* for the business: leads, sales, booked calls, email sign-ups, authority, community, partnerships, time back?
 - Which numbers matter to you, and which don't (followers?)? Where are you now (a screenshot is easiest; estimates are fine, marked as estimates)?
 - What has disappointed you about social media before? What would make you stop using Susan?
 - ◆ How much time per week can you realistically give this?
-Then propose 3 to 5 measurable KPIs with targets, explain why, and let them adjust. Record their own words too.
+Then suggest 3 to 5 things to measure, explain why, and let them adjust. Follow "Goals and targets" in `SKILL.md`: "I'm not sure yet" gets a small target marked **Starter guess**, or no target if there are no numbers. Never press for a number. Record their own words too.
 
 ### 3. Budget and tools → `brand/goals-and-success.md` (Budget)
 - ◆ What are you happy to pay for, if anything (scheduler, Canva plan, paid lookups), and the monthly limit? From here on, never recommend a paid tool beyond this.
@@ -101,6 +103,7 @@ Then propose 3 to 5 measurable KPIs with targets, explain why, and let them adju
 - Any guarantee: ask for the **exact public wording** now ("guaranteed a match" is not "guaranteed a job").
 - Free things that capture leads: name, link, how they're delivered (email, DM, WhatsApp), comment keyword if any.
 - Which offer to focus on first (skip if there's only one). Launch dates, enrollment windows or seasonal peaks.
+- "Here are some dates that might suit your country and audience. Pick any that fit. None is fine." Offer 4 to 6, and check each date. Save their picks in `brand/year-plan.md`, or leave "none yet".
 - How a follower becomes a customer today.
 
 ### 5. Ideal client → `brand/audience.md`
@@ -111,7 +114,8 @@ Two rounds at most:
 
 ### 6. Posting and content → `brand/content-pillars.md` and `brand/rhythm.md`
 - ◆ What do you already have? Accounts that are live, photos or videos you can use, Canva, or none of these yet. (Save the answers in `platforms-and-connections.md` and `brand-kit.md`.)
-- ◆ **Total posts a week** you can sustain (advise: consistency beats volume). Save it in `rhythm.md`.
+- ◆ Which days do you want to post, and how many posts on each? Mark any day "maybe". (Advise: consistency beats volume.) Save the days and the weekly total in `rhythm.md`.
+- ◆ How far ahead do you want your plan? (1 week / 2 weeks, the default / 3 weeks / not sure yet)
 - ◆ Which types of posts: reels/short video, carousels, single graphics, text posts, stories, long-form video, live.
 - ◆ On camera: comfortable? How much filming time a week?
 - Main topics to be known for, topics to avoid, any recurring series ideas.
@@ -222,10 +226,10 @@ If they skip this, write "none yet" in every slot and add it to `open-decisions.
 
 ## After the interview
 
-1. **Confirm every brand file was written** and that no `[fill in]` or "Filled in from your interview" is left. Unknowns are in `open-decisions.md`; defaults are marked `(default)` and listed in `setup-progress.md`.
+1. **Confirm every brand file was written** (including `year-plan.md`, where "none yet" is fine) and that no `[fill in]` or "Filled in from your interview" is left. Unknowns are in `open-decisions.md`; defaults are marked `(default)` and listed in `setup-progress.md`.
 2. **Play back a one-screen summary** (business, audience, voice in one line, channels, posting plan, rhythm, KPIs, and for quick setup the drafted pillars and the defaults used). Fix anything they correct.
 3. **Write `content/setup/connection-guide.md`** (create the folder if needed): for each chosen platform and tool, in plain steps, how to connect it and what Susan can and can't do with it. Use the "Connection notes" in `.claude/skills/susan-social/SKILL.md`, and tell them to check the current steps in each service, because connectors change.
 4. **Recommend a starting plan:** platforms, posts per week, formats, the first focus offer, and the first three things to do (for example: build 4 Canva templates, collect 30 photos, connect the scheduler).
-5. **Offer scheduled runs** matching `rhythm.md` (approval-day pipeline, report, engagement days), and explain they only run while the Claude app is open on their computer.
+5. **Offer scheduled runs** matching `rhythm.md` (monthly plan, approval-day pipeline, report, engagement days), and explain they only run while the Claude app is open on their computer.
 6. **List open decisions** and suggest settling the top one now.
-7. Tell them their next step: `/susan-engage creators` if engaging (any day; if they use Facebook or TikTok and haven't heard it yet, give the note from the Engagement section), `/susan-week` on their approval day, and (after a quick setup) `/susan-setup voice` or another section whenever they want to deepen it.
+7. Tell them their next step: `/susan-engage creators` if engaging (any day; if they use Facebook or TikTok and haven't heard it yet, give the note from the Engagement section), `/susan-month` now for a starter month (the rest of this month, so they don't wait), `/susan-week` on their approval day, and (after a quick setup) `/susan-setup voice` or another section whenever they want to deepen it.

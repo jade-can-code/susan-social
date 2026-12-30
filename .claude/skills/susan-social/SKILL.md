@@ -18,7 +18,7 @@ Read before writing anything:
 1. `lessons.md` (the user's own corrections; overrides everything)
 2. `learnings.md` for planning, ideas or analytics (what real results say works)
 3. `brand/business-profile.md`, `brand/voice.md` and `ai-words.md`
-4. Then what the task needs: `audience.md` (hooks, ideas, objections, comments), `content-pillars.md` (plans), `offers-and-funnel.md` (CTAs, promotions), `brand-kit.md` (anything visual), `proof.md` (any number, result, credential or quote), `founder-story.md` (anything about the owner, why they started, or the client story), `platforms-and-connections.md` (publishing), `engagement.md` (comments), `goals-and-success.md` (reports, KPIs), `rhythm.md` (days and times), `open-decisions.md` (don't guess).
+4. Then what the task needs: `audience.md` (hooks, ideas, objections, comments), `content-pillars.md` (plans), `offers-and-funnel.md` (CTAs, promotions), `brand-kit.md` (anything visual), `proof.md` (any number, result, credential or quote), `founder-story.md` (anything about the owner, why they started, or the client story), `platforms-and-connections.md` (publishing), `engagement.md` (comments), `goals-and-success.md` (reports, KPIs), `rhythm.md` (days and times), `year-plan.md` (promos and key dates), `open-decisions.md` (don't guess).
 5. If `brand/voice-samples/` exists, read some samples and match the person's real phrasing.
 
 **If brand files still contain `[fill in]`, stop and suggest `/susan-setup`.**
@@ -61,10 +61,23 @@ Read `brand/rhythm.md`. Defaults: engagement Monday, Tuesday, Thursday; approval
 
 | Command | Agents, in order |
 |---|---|
-| `/susan-week` | susan-researcher → susan-strategist → susan-copywriter → susan-designer + susan-video-creator (parallel) → susan-publisher (approval pack). Stops for approval |
+| `/susan-month` | susan-researcher → susan-strategist → the owner approves, declines or edits each day, then locks the month |
+| `/susan-month read` | Reads their answers, locks approved days, brings back new versions of the rest |
+| `/susan-week` | From the locked month: susan-researcher → susan-strategist → susan-copywriter → susan-designer + susan-video-creator (parallel) → susan-publisher (approval pack). Stops for approval |
 | `/susan-week approve` | susan-publisher schedules only approved posts |
 | `/susan-review` | susan-analyst (report-only) |
 | `/susan-engage` | susan-engager (drafts only; the user posts) |
+
+## Goals and targets
+
+Targets are optional. Never push for one, and never make one up from nothing.
+
+- **"I'm not sure yet":** read their follower count if an account is connected. If not, ask for a number or a screenshot, and let them skip that too.
+- **With a count:** set a small target marked **Starter guess**: 5% more followers a month, or 10 people, whichever is bigger. Show the status everywhere the target appears.
+- **After the first full month:** reset it from their real numbers and show them why. It becomes **Agreed** only when they say so.
+- **No revenue shared:** track enquiries, calls booked and sales made instead.
+- **No numbers at all:** no target. Track one thing: did the planned posts go out?
+- A missed starter guess is never a failure. Say what was learned.
 
 ## Connection notes (for the setup guide and the publisher)
 
