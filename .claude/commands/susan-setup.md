@@ -31,7 +31,7 @@ If `setup-progress.md` shows a setup in progress, skip this and continue where t
 - **Examples:** give a fill-in pattern ("We help ___ get ___ by ___") or an example from a clearly different industry. Never an example close enough to copy as their answer.
 - **Ask for files instead of retyping:** brand guides, voice guides, strategy docs, past posts, testimonials, analytics screenshots. Read every file they give you.
 - **Dig one level deeper** on vague or jargon answers ("high-priority people" → "who exactly, and who pays?"). One follow-up, not an interrogation.
-- **Play back** a two-line summary at the end of each section and let them correct it.
+- **Play back** a two-line summary at the end of each section and let them correct it. In quick setup, skip this until the end, except for the founder story.
 - **Write as you go.** After each section, fill in that section's brand file straight away and update `.claude/skills/susan-social/brand/setup-progress.md` (mode, sections done, defaults assumed). On restart, read it and continue where they stopped.
 - **Replace every `[fill in]`** with an answer, a default (marked `(default)`), "none", or "see open-decisions #N". Replace the "Filled in from your interview" slot in `voice.md` too. The weekly pipeline won't run while any `[fill in]` is left.
 - **Never invent business facts** (results, prices, links, names, claims). Unknowns go to `brand/open-decisions.md`. Defaults are only for preferences (rhythm, mix, emoji, posts per run), and every default is listed in `setup-progress.md` so the owner can review it.
@@ -230,10 +230,12 @@ If they skip this, write "none yet" in every slot and add it to `open-decisions.
 
 ## After the interview
 
+**Keep the last message short: under 120 words, with one next step.** Say it's done, sum up their business and posting days in two lines, and give the one thing to do now: `/susan-month`. Put everything else (defaults, open decisions, weekly routine, other commands, colors) in `content/setup/connection-guide.md` and link it once. The steps below say what to prepare, not what to put in that message.
+
 1. **Confirm every brand file was written** (including `year-plan.md`, where "none yet" is fine) and that no `[fill in]` or "Filled in from your interview" is left. Unknowns are in `open-decisions.md`; defaults are marked `(default)` and listed in `setup-progress.md`.
-2. **Play back a one-screen summary** (business, audience, voice in one line, channels, posting plan, rhythm, KPIs, and for quick setup the drafted pillars and the defaults used). Fix anything they correct.
+2. **Before that last message, play back a one-screen summary** (business, audience, voice in one line, channels, posting plan, rhythm, KPIs, and for quick setup the drafted pillars and the defaults used). Fix anything they correct.
 3. **Write `content/setup/connection-guide.md`** (create the folder if needed): for each chosen platform and tool, in plain steps, how to connect it and what Susan can and can't do with it. Use the "Connection notes" in `.claude/skills/susan-social/SKILL.md`, and tell them to check the current steps in each service, because connectors change.
 4. **Recommend a starting plan:** platforms, posts per week, formats, the first focus offer, and the first three things to do (for example: build 4 Canva templates, collect 30 photos, connect the scheduler).
 5. **Offer scheduled runs** matching `rhythm.md` (monthly plan, approval-day pipeline, report, engagement days), and explain they only run while the Claude app is open on their computer.
-6. **List open decisions** and suggest settling the top one now.
-7. Tell them their next step: `/susan-engage creators` if engaging (any day; if they use Facebook or TikTok and haven't heard it yet, give the note from the Engagement section), `/susan-month` now for a starter month (the rest of this month, so they don't wait), `/susan-week` on their approval day, and (after a quick setup) `/susan-setup voice` or another section whenever they want to deepen it.
+6. **List open decisions** in the guide, most important first.
+7. Write the order to do things in, in the guide: `/susan-engage creators` if engaging (any day; if they use Facebook or TikTok and haven't heard it yet, give the note from the Engagement section), `/susan-month` now for a starter month (the rest of this month, so they don't wait), `/susan-week` on their approval day, and (after a quick setup) `/susan-setup voice` or another section whenever they want to deepen it.

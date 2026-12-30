@@ -38,7 +38,9 @@ Month folder: `content/monthly/<yyyy-mm>/`.
 3. **Declined:** suggest something new, not the same idea reworded. **Edited:** do what the note says and nothing else. Add 1 to that day's `round` and show only those days again for a quick yes. They stay out of the schedule until then.
 4. Tell them the next step: `/susan-week` on their approval day.
 
-**A locked day never changes unless the owner reopens it.** If you think one should, say so and let them decide.
+**Only a yes to words they've seen counts as approval.** "You decide" or "whatever you think" lets you suggest something. Show it and get a yes before saving it as approved.
+
+**A locked day never changes unless the owner reopens it.** If they ask you to change one, ask first: "Shall I reopen the 5th?" If you think one should, say so and let them decide.
 
 ## The files
 
