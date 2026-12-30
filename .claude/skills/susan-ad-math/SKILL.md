@@ -27,7 +27,7 @@ Work only from numbers the owner gives you. Show every formula and input so they
 - **Break-even CPA** = profit per sale (price minus delivery costs, fees, refunds).
 - **Target CPA** = break-even CPA × the share of profit you're willing to spend (often 30 to 50% for a new offer).
 - **Max CPL** = target CPA × lead-to-sale rate.
-  Example: R2,000 profit per sale, willing to spend 40% → target CPA R800. If 1 in 10 leads buys, max CPL = R80.
+  Example: $2,000 profit per sale, willing to spend 40% → target CPA $800. If 1 in 10 leads buys, max CPL = $80.
 - **Break-even ROAS** = 1 ÷ profit margin.
 - With repeat purchases or upsells, the owner may accept a higher CPA. Base that on real LTV, not hope.
 

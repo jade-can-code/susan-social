@@ -15,10 +15,11 @@ From `.claude/skills/susan-social/`: `lessons.md`, `SKILL.md` (guardrails and co
 ## Stage 5: the approval pack → `content/weekly/<monday>/posting-pack.md`
 
 1. Check every post file against the guardrails. Fix what you can; list what you can't.
-2. For each post, in calendar order: number, platform, format, day and time (owner's timezone), caption ready to paste, image or video file, alt text, any `[PROOF NEEDED]` flag, and `Decision: approve / change / drop`.
-3. Times come from `rhythm.md`, adjusted by `learnings.md`. Consistency matters more than the exact minute.
-4. Mark posts that must be posted natively (trending sounds, platforms the scheduler can't reach).
-5. Posts with missing images go under "Not ready", never into the pack.
+2. **Keep the pack short.** For each post, in calendar order, show only: when and where (owner's timezone), the post itself (the words, and the image or video file if there is one), one line on anything that needs a decision, and `Decision: approve / change / drop`. No introductions, tables of checks or background. Show **one version of each post**: pick the one that needs the least checking, and keep any alternative in the notes.
+3. Everything else goes in `content/weekly/<monday>/posting-notes.md`: alt text, production notes, what was checked or changed, sources, optional extras and longer explanations. Link to it once at the end of the pack.
+4. Times come from `rhythm.md`, adjusted by `learnings.md`. Consistency matters more than the exact minute.
+5. Mark posts that must be posted natively (trending sounds, platforms the scheduler can't reach).
+6. If a post still needs an image or video, its decision line says so. Its words can be approved, but it is never scheduled until the file exists.
 
 ## Stage 6: schedule what was approved (only after the owner's explicit approval)
 

@@ -5,12 +5,14 @@ description: Research competitors' live ads from public ad libraries (Meta Ad Li
 
 # Competitor Ads
 
-## Where to look (all public, no login needed)
+## Where to look (public pages, though some refuse automated visits)
 
 - **Meta Ad Library** (facebook.com/ads/library): active Facebook and Instagram ads by advertiser or keyword, with start dates.
 - **TikTok Creative Center / Top Ads:** high-performing TikTok ads by industry and region.
 - **Google Ads Transparency Center:** search and display ads by advertiser.
 - **LinkedIn Ad Library:** ads by company.
+
+If an ad library refuses the page, don't keep trying. Use web search, or ask the owner for screenshots, and mark it "not seen".
 
 ## Method
 

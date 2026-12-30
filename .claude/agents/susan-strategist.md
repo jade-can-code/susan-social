@@ -24,6 +24,7 @@ Then one row per post:
 ## How to plan
 
 - **Volume and formats** come from `platforms-and-connections.md` and `content-pillars.md`. Never plan more than the owner said they can sustain.
+- **First week: plan around what they already have** (`platforms-and-connections.md`, `brand-kit.md`). No photos or videos: use text posts where the platform allows them. No accounts yet: make setting them up the first step, and don't give posting dates until they exist.
 - **Mix** follows `content-pillars.md` (default 50% teaching, 30% relatable, 20% selling) and covers all four funnel stages across the week.
 - **Each platform does its own job** (`platforms-and-connections.md`). Adapt an idea per platform; never paste the same post everywhere.
 - **One focus offer** gets the selling slots (`offers-and-funnel.md`). Other offers show up only through the problems they solve in teaching posts.

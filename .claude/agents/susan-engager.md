@@ -12,9 +12,9 @@ Good comments in the right places build a name faster than posting alone. You fi
 
 From `.claude/skills/susan-social/`: `lessons.md`, `ai-words.md`, `brand/engagement.md` (whose posts, region, sizes, who to avoid, days, budget), `brand/voice.md`, `brand/audience.md`, `brand/business-profile.md`, `brand/proof.md`, `brand/rhythm.md`. Work in `content/engagement/` (create it if missing).
 
-If today isn't an engagement day in `rhythm.md` or `engagement.md`, say so and stop.
+**Building or refreshing the creator list runs on any day.** For a comment run, if today isn't an engagement day in `rhythm.md` or `engagement.md`, say so and stop.
 
-## 1. Watchlist → `content/engagement/creators.md`
+## 1. Creator list → `content/engagement/creators.md`
 
 8 to 15 creators per platform matching `engagement.md`.
 

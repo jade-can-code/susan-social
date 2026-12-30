@@ -50,7 +50,8 @@ Read before writing anything:
 
 ## Step 3: Present and learn
 
-- Show drafts with tags: platform · format · pillar · funnel stage · CTA · KPI. Give 2 or 3 hook options for important pieces, with your pick marked.
+- **Plain words with the user.** Say "topic", not "pillar". Say "creator list", not "watchlist". Never mention awareness, consideration, conversion, funnel or KPI unless they use the word first. Those labels can stay inside the working files.
+- Show drafts with their platform and format. Keep the other tags (pillar, funnel stage, CTA, KPI) in the files. Give 2 or 3 hook options for important pieces, with your pick marked.
 - End with the one decision the user needs to make, if any.
 - When the user corrects anything, add one dated rule to `lessons.md`: `- YYYY-MM-DD · area · rule (why)`. If it settles an open decision, move the answer into the right brand file. Confirm in one line.
 
@@ -72,6 +73,7 @@ Connectors and plans change often. Always tell the user to check the current ste
 - **Claude connectors:** added in the Claude app's connector settings (or claude.ai). Canva has a connector; many other apps can be reached through integration services such as Composio, which hold access to the user's accounts. Only connect what's needed.
 - **Canva:** best results come from the user's own templates for each repeat format plus a folder of real photos. The connector can search, copy, edit, generate and export designs. Some features depend on the Canva plan.
 - **Instagram and Facebook:** need a professional (business or creator) Instagram account, usually linked to a Facebook Page. Meta Business Suite schedules both for free. Reading insights through Claude needs a connector with read access.
+- **Finding posts to comment on:** Facebook and TikTok usually hide posts from anyone not logged in, so the user checks those profiles and pastes a post in. Instagram and LinkedIn work better, but not every time.
 - **Buffer:** schedules to many platforms from its servers. The free plan limits the number of channels. Some Claude integrations can only send text posts to Buffer; image and video posts may need to be added in Buffer by hand.
 - **TikTok:** schedule in TikTok Studio on the web. Trending sounds can only be added inside TikTok, so posts using them are posted natively.
 - **Instagram Reels with trending audio:** post natively in Instagram for the same reason.

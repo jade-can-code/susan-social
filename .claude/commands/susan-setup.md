@@ -1,5 +1,5 @@
 ---
-description: Susan Social's setup interview. Learns your business, goals, audience, voice, founder story, brand, channels, posting rhythm, engagement preferences and what success means to you, then writes your brand files and a personal channel-connection guide. Quick (about 20 minutes) or full (about 50 minutes). Usage /susan-setup [quick | full | section name to redo]
+description: Susan Social's setup interview. Learns your business, goals, audience, voice, founder story, brand, channels, posting rhythm, engagement preferences and what success means to you, then writes your brand files and a personal channel-connection guide. Quick (20 to 60 minutes for most people) or full (longer, in more than one sitting). Usage /susan-setup [quick | full | section name to redo]
 argument-hint: "[quick | full | section to redo, e.g. channels | voice | story | success]"
 ---
 
@@ -13,8 +13,8 @@ Run this yourself in the main conversation (agents can't ask the user questions)
 
 Open with one short message, then ask with the AskUserQuestion tool:
 
-- **Quick setup (about 20 minutes, recommended for most people):** about 14 core questions. Susan fills everything else with sensible defaults, lists every default for you to review, and you can deepen any section later with `/susan-setup <section>`.
-- **Full setup (about 50 minutes):** all 14 sections, one at a time. Best results from week one.
+- **Quick setup (20 to 60 minutes for most people, recommended):** about 15 core questions. Stop any time and pick up where you left off. Susan fills everything else with sensible defaults, lists every default for you to review, and you can deepen any section later with `/susan-setup <section>`.
+- **Full setup (longer; plan on more than one sitting):** all 14 sections, one at a time. Best results from week one.
 
 Either way: "I save as we go, so you can stop any time and type `/susan-setup` to carry on."
 
@@ -24,7 +24,9 @@ If `setup-progress.md` shows a setup in progress, skip this and continue where t
 
 ## How to interview
 
-- **Small rounds:** 3 or 4 questions per message, each asking **one thing**. Don't bundle ("where are you based, which markets, which spelling and which local references?" loses its last parts). Anything with obvious options (spelling, account type, emoji, days, yes/no/later) goes in AskUserQuestion as multiple choice. In this file, ◆ marks those questions.
+- **Few questions at a time:** ask 1 or 2 questions per message, and never more than 4. Count every part as a question. A round or section below is a group of topics, not one message: split it up. If their answers are short, keep yours short too and ask one at a time. If they answer one question at length and miss another, ask the missed one again on its own.
+- **One thing per question.** Don't bundle ("where are you based, which markets, which spelling and which local references?" loses its last parts). Anything with obvious options (spelling, account type, emoji, days, yes/no/later) goes in AskUserQuestion as multiple choice. In this file, ◆ marks those questions.
+- **Plain words:** follow the plain-words rule in `.claude/skills/susan-social/SKILL.md`, Step 3.
 - **Always allow "not sure" or "skip".** Skipped items go to `open-decisions.md`.
 - **Examples:** give a fill-in pattern ("We help ___ get ___ by ___") or an example from a clearly different industry. Never an example close enough to copy as their answer.
 - **Ask for files instead of retyping:** brand guides, voice guides, strategy docs, past posts, testimonials, analytics screenshots. Read every file they give you.
@@ -52,20 +54,21 @@ Ask these in 6 rounds (AskUserQuestion where marked ◆). Then fill every brand 
 
 **Round 3: channels and content**
 8. ◆ Which platforms (multi-select), with handles.
-9. ◆ Posts per week in total (3 / 5 / 7), and ◆ are you happy on camera (yes / sometimes / no)?
-10. ◆ Budget for tools (free only / up to $20 a month / up to $50 a month / more).
+9. ◆ What do you already have? Accounts that are live, photos or videos you can use, Canva, or none of these yet. (Save the answers in `platforms-and-connections.md` and `brand-kit.md`.)
+10. ◆ Posts per week in total (3 / 5 / 7), and ◆ are you happy on camera (yes / sometimes / no)?
+11. ◆ Budget for tools (free only / up to $20 a month / up to $50 a month / more).
 
 **Round 4: voice**
-11. ◆ "Do you have paying clients yet?" Then ask the Path A or Path B questions from section 8 (Voice), word for word, and write the answers into `voice.md` as it says there. ◆ Emoji (none / a few / lots). Skip section 8's other follow-ups: use their answers and defaults.
+12. ◆ "Do you have paying clients yet?" Then ask the Path A or Path B questions from section 8 (Voice), word for word, and write the answers into `voice.md` as it says there. ◆ Emoji (none / a few / lots). Skip section 8's other follow-ups: use their answers and defaults.
 
 **Round 5: founder story (short version)**
 
-12. Ask these from section 9 (Founder story), word for word: question 1, question 2, question 4, and question 5 from their path. If they tell you about a client, ask question 6 too. Then build, check and save the story in `founder-story.md` as section 9 says. They can choose "later": write "none yet" in every slot and tell them `/susan-setup story` picks it up any time.
+13. Ask these from section 9 (Founder story), word for word: question 1, question 2, question 4, and question 5 from their path. If they tell you about a client, ask question 6 too. Then build, check and save the story in `founder-story.md` as section 9 says. They can choose "later": write "none yet" in every slot and tell them `/susan-setup story` picks it up any time.
 
 **Round 6: look and limits**
 
-13. Brand colors and fonts, or "use my Canva Brand Kit", or "none yet".
-14. Claims you must never make, and whether your industry is regulated (finance, health, legal, employment and recruitment, other).
+14. Brand colors and fonts, or "use my Canva Brand Kit", or "none yet".
+15. Claims you must never make, and whether your industry is regulated (finance, health, legal, employment and recruitment, other).
 
 **Quick defaults** (all marked `(default)` in the brand files and listed in `setup-progress.md`): 50/30/20 mix; approval Wednesday, report Friday 09:00, engagement Monday, Tuesday and Thursday; their stated timezone; the owner approves alone; 3 engagement posts per platform per run on the platforms they post on, free methods only; AI imagery for backgrounds and objects only; no scheduler connected yet (manual upload list).
 
@@ -107,6 +110,7 @@ Two rounds at most:
 - If a second audience pays you (for example hiring companies, corporate buyers), ask the same 3 things for them: who they are, their top problems, how they buy.
 
 ### 6. Posting and content → `brand/content-pillars.md` and `brand/rhythm.md`
+- ◆ What do you already have? Accounts that are live, photos or videos you can use, Canva, or none of these yet. (Save the answers in `platforms-and-connections.md` and `brand-kit.md`.)
 - ◆ **Total posts a week** you can sustain (advise: consistency beats volume). Save it in `rhythm.md`.
 - ◆ Which types of posts: reels/short video, carousels, single graphics, text posts, stories, long-form video, live.
 - ◆ On camera: comfortable? How much filming time a week?
@@ -205,6 +209,7 @@ If they skip this, write "none yet" in every slot and add it to `open-decisions.
 
 ### 13. Engagement → `brand/engagement.md`
 - ◆ Help commenting on other people's posts to grow your name? (Yes / no / later.)
+- If they use Facebook or TikTok, say: "Facebook and TikTok usually hide posts from anyone not logged in. I'll give you profiles to check. Paste me a post and I'll write the comment. Instagram and LinkedIn work better, but not every time."
 - If yes: whose posts (start from the creators named in the Ideal client section), which region, what size mix, and anyone to avoid.
 - Which platforms, how many posts per run (default 3 to 5), which days, and how much time per run.
 - ◆ OK to use small paid lookups? Budget per run? (Default: free only.)
@@ -223,4 +228,4 @@ If they skip this, write "none yet" in every slot and add it to `open-decisions.
 4. **Recommend a starting plan:** platforms, posts per week, formats, the first focus offer, and the first three things to do (for example: build 4 Canva templates, collect 30 photos, connect the scheduler).
 5. **Offer scheduled runs** matching `rhythm.md` (approval-day pipeline, report, engagement days), and explain they only run while the Claude app is open on their computer.
 6. **List open decisions** and suggest settling the top one now.
-7. Tell them their next step: `/susan-engage creators` if engaging, `/susan-week` on their approval day, and (after a quick setup) `/susan-setup voice` or another section whenever they want to deepen it.
+7. Tell them their next step: `/susan-engage creators` if engaging (any day; if they use Facebook or TikTok and haven't heard it yet, give the note from the Engagement section), `/susan-week` on their approval day, and (after a quick setup) `/susan-setup voice` or another section whenever they want to deepen it.

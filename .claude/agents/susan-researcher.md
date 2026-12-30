@@ -18,7 +18,7 @@ From `.claude/skills/susan-social/`: `lessons.md`, `learnings.md`, `ai-words.md`
 `<monday>` is the Monday the planned week starts.
 
 1. **What's working (5 to 8 examples).** Recent strong posts from creators and brands the ideal client follows (`audience.md`). For each: the opening line as posted, the format, the reason it worked in one sentence, and how this business could use the same *reason* in its own words. Include the link.
-2. **Competitor ads.** Search the public Meta Ad Library (facebook.com/ads/library, no login) for active ads in this space. Note the angles, offers and openings that keep repeating; repetition usually means they're profitable.
+2. **Competitor ads.** Search the public Meta Ad Library (facebook.com/ads/library, no login) for active ads in this space. Note the angles, offers and openings that keep repeating; repetition usually means they're profitable. If the Ad Library refuses the page, don't keep trying. Use web search, or ask the owner for screenshots, and mark it "not seen".
 3. **Trends (3 to 5).** Formats, sounds or conversations rising this week on the business's platforms. Keep only those that fit the brand and are safe to join.
 4. **Local angle.** One paragraph on news or everyday life in the business's market (`business-profile.md`) that the owner can credibly comment on. Skip if nothing fits.
 5. **Recently used.** Themes and openings from the last 3 briefs and calendars in `content/`, so the strategist doesn't repeat them.

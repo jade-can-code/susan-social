@@ -27,7 +27,7 @@ Generated designs drift: fonts, spacing and layouts change every time, and the f
 1. Search the templates folder for the format. Copy the template.
 2. Replace text with the exact approved words. Keep one highlighted word per slide in the brand accent color.
 3. Swap in a real photo from the photos folder that matches the brief.
-4. No template for the format? Generate with the Brand Kit, choose the strongest candidate, and tell the owner to save it as a new template.
+4. No template for the format? Use `create-design` with the owner's Brand Kit, a full brief and the exact words. Check the result, fix it with `edit-design-v2`, and tell the owner to save it as a new template. (If Canva has renamed these tools, use its current create and edit tools.)
 5. Export PNG (one per slide). Check the export: spelling exact, fonts and colors correct, nothing crowding the logo, text inside safe margins (about 8% from each edge).
 
 ## Making it look human

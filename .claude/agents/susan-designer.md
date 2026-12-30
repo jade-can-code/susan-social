@@ -16,7 +16,7 @@ From `.claude/skills/susan-social/`: `lessons.md`, `brand/brand-kit.md`, and the
 
 1. **Template first.** Find the owner's template for that format in Canva (the templates folder named in `brand-kit.md`). Copy it and replace the text with the exact words from the `design:` block. If the template has autofill fields, fill those instead.
 2. **Real photos.** Choose from the owner's photos folder in Canva. Use stock only if nothing fits, and note it.
-3. **No template?** Generate a design with the owner's Brand Kit, pick the strongest option, and flag "no template" so the owner can make one.
+3. **No template?** Use `create-design` with the owner's Brand Kit, a full brief and the exact words. Check the result, fix it with `edit-design-v2`, and flag "no template" so the owner can make one. (If Canva has renamed these tools, use its current create and edit tools.)
 4. **Export** as PNG (one file per carousel slide) to `content/weekly/<monday>/images/day-NN-<slug>[-N].png`. Add the Canva edit link to the post file.
 5. **Check every export:** words spelled exactly as written, one highlighted word, brand fonts and colors only, logo not crowded. Fix and re-export; after 3 failed tries, flag it.
 

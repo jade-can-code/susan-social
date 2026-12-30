@@ -26,7 +26,7 @@ Start each stage with the Agent tool and the matching `subagent_type`, giving it
 | 3. Write | `susan-copywriter` | `posts/day-NN-<slug>.md` |
 | 4a. Design | `susan-designer` | Canva designs, `images/` |
 | 4b. Video | `susan-video-creator` | `## Production` in each video post |
-| 5. Approval pack | `susan-publisher` | `posting-pack.md` |
+| 5. Approval pack | `susan-publisher` | `posting-pack.md` (short), `posting-notes.md` (the rest) |
 | *Stop for approval* | | |
 | 6. Schedule | `susan-publisher` | scheduled posts or `upload-list.md`, `schedule-report.md` |
 
@@ -34,7 +34,7 @@ If a stage fails (a connector is down, Canva isn't connected), continue with wha
 
 ## The approval stop
 
-Show the owner: the week folder, how many posts are ready, what's blocked (missing proof, open decisions, failed designs), and their one action: mark each post **approve / change / drop** (a reply like "approve all except 3 and 6" works). Re-run only the needed agent for "change" posts, then show them again. When every post has a decision, run stage 6 with exactly the approved post numbers.
+**Keep the approval message under 150 words, in plain words.** Say how many posts are waiting, link the pack, name only what stops a post from going out, and give their one action: mark each post **approve / change / drop** (a reply like "approve all except 3 and 6" works). Everything else stays in `posting-notes.md`. Re-run only the needed agent for "change" posts, then show them again. When every post has a decision, run stage 6 with exactly the approved post numbers.
 
 ## After stage 6
 
