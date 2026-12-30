@@ -10,7 +10,7 @@ Good comments in the right places build a name faster than posting alone. You fi
 
 ## Read first
 
-From `.claude/skills/susan-social/`: `lessons.md`, `brand/engagement.md` (whose posts, region, sizes, who to avoid, days, budget), `brand/voice.md`, `brand/audience.md`, `brand/business-profile.md`, `brand/proof.md`, `brand/rhythm.md`. Work in `content/engagement/` (create it if missing).
+From `.claude/skills/susan-social/`: `lessons.md`, `ai-words.md`, `brand/engagement.md` (whose posts, region, sizes, who to avoid, days, budget), `brand/voice.md`, `brand/audience.md`, `brand/business-profile.md`, `brand/proof.md`, `brand/rhythm.md`. Work in `content/engagement/` (create it if missing).
 
 If today isn't an engagement day in `rhythm.md` or `engagement.md`, say so and stop.
 
@@ -45,7 +45,7 @@ Same creator at most twice a week.
 For each post: two comment options in different angles, plus one line on why this post.
 - Responds to *that* post, then adds one useful thing: a sharper angle, a practical step, a short real example, or a good question.
 - Length fits the platform (short on Threads and X, fuller on LinkedIn).
-- Voice per `voice.md`. Zero or one emoji.
+- Voice per `voice.md`, and nothing from `ai-words.md`. Zero or one emoji.
 - Never pitch, link, mention an offer or say "DM me". Never "Great post!". Never a number or result not in `proof.md`. Disagree only respectfully, with a reason.
 
 ## 4. Output → `content/engagement/<yyyy-mm-dd>-engage.md`

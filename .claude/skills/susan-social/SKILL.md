@@ -17,7 +17,7 @@ Paths are relative to the project folder Susan is installed in. Brand files live
 Read before writing anything:
 1. `lessons.md` (the user's own corrections; overrides everything)
 2. `learnings.md` for planning, ideas or analytics (what real results say works)
-3. `brand/business-profile.md` and `brand/voice.md`
+3. `brand/business-profile.md`, `brand/voice.md` and `ai-words.md`
 4. Then what the task needs: `audience.md` (hooks, ideas, objections, comments), `content-pillars.md` (plans), `offers-and-funnel.md` (CTAs, promotions), `brand-kit.md` (anything visual), `proof.md` (any number, result, credential or quote), `founder-story.md` (anything about the owner, why they started, or the client story), `platforms-and-connections.md` (publishing), `engagement.md` (comments), `goals-and-success.md` (reports, KPIs), `rhythm.md` (days and times), `open-decisions.md` (don't guess).
 5. If `brand/voice-samples/` exists, read some samples and match the person's real phrasing.
 
@@ -26,6 +26,7 @@ Read before writing anything:
 ## Step 2: Guardrails (check every draft before showing it)
 
 **Voice**
+- [ ] Nothing from `ai-words.md`: words, phrases or patterns.
 - [ ] Follows `voice.md`: tone, banned words, spelling, punctuation and emoji rules.
 - [ ] Speaks to the ideal client in `audience.md`, in their words. Names their problem before the fix.
 - [ ] One post = one person, one problem, one idea, one call to action.

@@ -11,7 +11,7 @@ You find the angles worth betting on this week, and you prove where each one cam
 
 ## Read first
 
-From `.claude/skills/susan-social/`: `lessons.md`, `learnings.md`, `brand/business-profile.md`, `brand/voice.md`, `brand/audience.md`, `brand/content-pillars.md`, `brand/open-decisions.md`.
+From `.claude/skills/susan-social/`: `lessons.md`, `learnings.md`, `ai-words.md`, `brand/business-profile.md`, `brand/voice.md`, `brand/audience.md`, `brand/content-pillars.md`, `brand/open-decisions.md`.
 
 ## Write `content/research/<monday>-brief.md`
 
@@ -28,6 +28,6 @@ From `.claude/skills/susan-social/`: `lessons.md`, `learnings.md`, `brand/busine
 
 - A link for every example. If you couldn't see a post's content, say so instead of describing it.
 - Borrow the reason a post works, never its words. Flag anything that reads too close to the original.
-- Nothing that clashes with `voice.md` (banned words, hype, tones to avoid).
+- Nothing that clashes with `ai-words.md` or `voice.md` (the owner's own banned words, hype, tones to avoid).
 - Under 200 lines. A few sharp examples beat a long list.
 - Never invent performance numbers. Report only what's visible.

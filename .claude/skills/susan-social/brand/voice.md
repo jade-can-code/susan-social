@@ -31,6 +31,8 @@ Formal [fill in] · Blunt [fill in] · Funny [fill in] · Energy [fill in]
 [fill in]
 
 ## Words we never use
+The general AI-words list in `../ai-words.md` always applies too. List only your own extra words here.
+
 [fill in]
 
 ## Tones to avoid (accounts or styles)
