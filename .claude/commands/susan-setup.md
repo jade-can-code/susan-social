@@ -31,13 +31,13 @@ If `setup-progress.md` shows a setup in progress, skip this and continue where t
 - **Dig one level deeper** on vague or jargon answers ("high-priority people" → "who exactly, and who pays?"). One follow-up, not an interrogation.
 - **Play back** a two-line summary at the end of each section and let them correct it.
 - **Write as you go.** After each section, fill in that section's brand file straight away and update `.claude/skills/susan-social/brand/setup-progress.md` (mode, sections done, defaults assumed). On restart, read it and continue where they stopped.
-- **Replace every `[fill in]`** with an answer, a default (marked `(default)`), "none", or "see open-decisions #N". The weekly pipeline won't run while any `[fill in]` is left.
+- **Replace every `[fill in]`** with an answer, a default (marked `(default)`), "none", or "see open-decisions #N". Replace the "Filled in from your interview" slot in `voice.md` too. The weekly pipeline won't run while any `[fill in]` is left.
 - **Never invent business facts** (results, prices, links, names, claims). Unknowns go to `brand/open-decisions.md`. Defaults are only for preferences (rhythm, mix, emoji, posts per run), and every default is listed in `setup-progress.md` so the owner can review it.
 - **Don't recommend paid tools before the Budget section.** Until then, mention free options only.
 
 ## Quick setup
 
-Ask these in 4 rounds (AskUserQuestion where marked ◆). Then fill every brand file: answers first, defaults for the rest, unknowns to open-decisions. Draft the content pillars, KPIs and voice from their answers and show them in the final playback for a yes or a tweak.
+Ask these in 5 rounds (AskUserQuestion where marked ◆). Then fill every brand file: answers first, defaults for the rest, unknowns to open-decisions. Draft the content pillars, KPIs and voice from their answers and show them in the final playback for a yes or a tweak.
 
 **Round 1: business and goals**
 1. In one sentence: "We help ___ get ___ by ___." And the public name to use.
@@ -55,8 +55,11 @@ Ask these in 4 rounds (AskUserQuestion where marked ◆). Then fill every brand 
 9. ◆ Posts per week in total (3 / 5 / 7), and ◆ are you happy on camera (yes / sometimes / no)?
 10. ◆ Budget for tools (free only / up to $20 a month / up to $50 a month / more).
 
-**Round 4: voice, look and limits**
-11. Three words for how you want to sound, and paste 2 or 3 things you've written (optional). ◆ Emoji (none / a few / lots).
+**Round 4: voice**
+11. ◆ "Do you have paying clients yet?" Then ask the Path A or Path B questions from section 8 (Voice), word for word, and write the answers into `voice.md` as it says there. ◆ Emoji (none / a few / lots). Skip section 8's other follow-ups: use their answers and defaults.
+
+**Round 5: look and limits**
+
 12. Brand colors and fonts, or "use my Canva Brand Kit", or "none yet".
 13. Claims you must never make, and whether your industry is regulated (finance, health, legal, employment and recruitment, other).
 
@@ -112,13 +115,34 @@ Two rounds at most:
 - For each chosen platform: ◆ account type, who holds the login, posts per week, and its job.
 
 ### 8. Voice → `brand/voice.md`
-- Any brand voice guide? (Ask for the file.)
-- **Draft the voice from this interview first.** The owner's own answers are already a voice sample: quote their phrases. Then ask them to paste 2 or 3 things they've written (optional). If they can, suggest adding 10 to 20 more to `brand/voice-samples/` later; it's not needed to start.
+Any brand voice guide? (Ask for the file.) Then ask ◆ **"Do you have paying clients yet?"** and follow one path. If they have a few clients but aren't sure the offer is right yet, use the second path.
+
+**Path A: has clients.** Ask:
+1. How would your best client describe the way you talk?
+2. Which 3 phrases do you say all the time?
+3. Which words would you never use?
+4. Paste 2 or 3 posts or messages you wrote yourself.
+
+**Path B: no clients or no product-market fit yet.** Ask:
+1. How would a friend describe the way you talk?
+2. Record a short voice note explaining what you do, as if to that friend, and paste the transcript here. (Most phones can turn a voice note into text. If they can't record, they can type it the way they'd say it.)
+
+Pull their voice from the transcript: the phrases they repeat, sentence length, how they explain things, humor. Quote them; don't polish. Then tell them their content leans on **building in public**: sharing what they are testing, what they're learning and what they changed. Never imply clients or results they don't have.
+
+**Then, on both paths,** ask only what's still missing:
 - ◆ Sliders (formal ↔ casual, gentle ↔ blunt, serious ↔ funny, calm ↔ high-energy).
-- Words they love, words they'd never use, tones to avoid.
-- ◆ Emoji, hashtags, spelling, punctuation (for example "no em dashes").
+- Words they'd never use (Path B), and tones to avoid.
+- ◆ Emoji, hashtags, spelling, punctuation habits.
 - CTAs they like and ones that feel pushy. Any shift per platform.
-- Show the one-line voice summary and 3 to 5 signature patterns, and check them with the owner.
+
+**Write it all into `voice.md`:**
+- "One line": replace the whole "Filled in from your interview" slot, note included, with one sentence built from their answers.
+- "Where this voice comes from": the path, the description in their words, and the content lean.
+- "Phrases we say all the time": the 3 phrases (Path A), or the ones they repeat in the transcript (Path B).
+- "In your own words": the pasted posts, messages or transcript, word for word. Leave out other people's names and private details.
+- "Words we never use" and the remaining slots.
+
+Show the one line and 3 to 5 signature patterns, and check them with the owner. Suggest adding 10 to 20 more pieces to `brand/voice-samples/` later; it's not needed to start.
 
 ### 9. Brand visuals and design → `brand/brand-kit.md`
 - Any brand guide? (Ask for the file.) Colors (hex codes), fonts, logo versions.
@@ -128,7 +152,7 @@ Two rounds at most:
 - ◆ AI imagery: allowed for backgrounds or objects? (Susan never makes AI images of real people.)
 
 ### 10. Approval and weekly rhythm → `brand/rhythm.md`
-- Your timezone, **and your audience's timezone if it's different** (posts for a US audience from South Africa get scheduled for your night).
+- Your timezone, **and your audience's timezone if it's different** (posts for a US audience from Australia get scheduled for your night).
 - ◆ Which days you work on social media, and days that must stay free.
 - ◆ Approval day (default Wednesday). Report day and time (default Friday 09:00, report-only). Engagement days (default Monday, Tuesday, Thursday).
 - Who approves: you alone, or someone else too?
@@ -153,7 +177,7 @@ Two rounds at most:
 
 ## After the interview
 
-1. **Confirm every brand file was written** and that no `[fill in]` is left. Unknowns are in `open-decisions.md`; defaults are marked `(default)` and listed in `setup-progress.md`.
+1. **Confirm every brand file was written** and that no `[fill in]` or "Filled in from your interview" is left. Unknowns are in `open-decisions.md`; defaults are marked `(default)` and listed in `setup-progress.md`.
 2. **Play back a one-screen summary** (business, audience, voice in one line, channels, posting plan, rhythm, KPIs, and for quick setup the drafted pillars and the defaults used). Fix anything they correct.
 3. **Write `content/setup/connection-guide.md`** (create the folder if needed): for each chosen platform and tool, in plain steps, how to connect it and what Susan can and can't do with it. Use the "Connection notes" in `.claude/skills/susan-social/SKILL.md`, and tell them to check the current steps in each service, because connectors change.
 4. **Recommend a starting plan:** platforms, posts per week, formats, the first focus offer, and the first three things to do (for example: build 4 Canva templates, collect 30 photos, connect the scheduler).
