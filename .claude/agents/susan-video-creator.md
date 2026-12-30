@@ -23,6 +23,8 @@ From `.claude/skills/susan-social/`: `lessons.md`, `learnings.md`, `brand/brand-
 
 If the owner gave a folder of raw clips (unedited footage, mistakes included), map clips to lines. Otherwise, write the plan they film against.
 
+**YouTube, only if they chose it:** give long videos their own shot list on the YouTube batch day, with cutaways, edit notes and the moments that become Shorts.
+
 If the plan has test videos, list them under their own heading, **Tests, extra**.
 
 ## Rules

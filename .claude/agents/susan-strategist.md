@@ -23,6 +23,7 @@ Write `month.json` and one file per planned day in `content/monthly/<yyyy-mm>/`,
 - **Test videos:** only if they're on in `growth-loop.md`. Add them on top of the plan, as `kind: "Test, extra"`, and never count them as planned posts. If they're off, don't mention them.
 - **Repeat what worked** in a slot that already exists, with a new example.
 - **No freebie?** Ask for a reply instead. Never invent a freebie.
+- **YouTube, only if they chose it:** use the `susan-youtube-plan` skill, stay within the number they picked, and use `kind: "YouTube video"` or `"YouTube Short"`. Give it its own filming list on the YouTube batch day.
 - **Promos** come only from `year-plan.md`. "None yet" means no promo.
 - **Targets** follow "Goals and targets" in `SKILL.md`. No numbers means no target.
 - **A real moment is needed?** Write "[You: a real moment about ...]". Never make one up.

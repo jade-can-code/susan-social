@@ -57,7 +57,7 @@ Read before writing anything:
 
 ## The weekly rhythm
 
-Read `brand/rhythm.md`. Defaults: engagement Monday, Tuesday, Thursday; approval day Wednesday; report Friday 09:00 (report-only, no tasks for the user). **Never give the user tasks on days `rhythm.md` marks as free.** Anything that comes up on a free day goes on the next work day's list. Scheduled posts may still go out any day from the scheduler's servers.
+Read `brand/rhythm.md`. Defaults: engagement Monday, Tuesday, Thursday; approval day Wednesday; report Friday 09:00 (report-only, no tasks for the user). **Never give the user tasks on days `rhythm.md` marks as free.** **Two batch days at most:** social on one, and YouTube on another if they chose it. Never put both on the same day. If YouTube is "none", never mention it. Anything that comes up on a free day goes on the next work day's list. Scheduled posts may still go out any day from the scheduler's servers.
 
 | Command | Agents, in order |
 |---|---|
@@ -90,5 +90,6 @@ Connectors and plans change often. Always tell the user to check the current ste
 - **Buffer:** schedules to many platforms from its servers. The free plan limits the number of channels. Some Claude integrations can only send text posts to Buffer; image and video posts may need to be added in Buffer by hand.
 - **TikTok:** schedule in TikTok Studio on the web. Trending sounds can only be added inside TikTok, so posts using them are posted natively.
 - **Instagram Reels with trending audio:** post natively in Instagram for the same reason.
-- **LinkedIn, YouTube, Pinterest, X, Threads:** each has native scheduling or works with schedulers like Buffer. Check what the user's scheduler supports.
+- **YouTube:** upload and schedule in YouTube Studio. Use the `susan-youtube-plan` skill.
+- **LinkedIn, Pinterest, X, Threads:** each has native scheduling or works with schedulers like Buffer. Check what the user's scheduler supports.
 - **Once a post is scheduled on a service's servers, it goes out while the user's computer is asleep.** Only the content creation needs the computer on.

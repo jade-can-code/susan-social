@@ -21,6 +21,7 @@ From `.claude/skills/susan-social/`: `lessons.md`, `learnings.md`, `ai-words.md`
 - **Graphics and carousels:** a `design:` block: which repeat format from `brand-kit.md`, the exact words for every slide, the one word to highlight per slide, photo direction (the owner's real photos first), and alt text.
 - **Short video:** opening line (first 2 seconds), body (one point per line, 45 seconds or less), the takeaway, the CTA, on-screen text, and a cover line.
 - **Stories:** three connected ones, on the days in `brand/growth-loop.md`: a real moment `[You: ...]`, one useful step, a question. Each can be filmed on a phone in minutes.
+- **YouTube, only if they chose it:** use the `susan-youtube-plan` skill for the titles, opening, outline, description, chapters and Shorts.
 - **Text platforms (Threads, X, LinkedIn):** the post, written natively for that platform.
 
 ## Rules

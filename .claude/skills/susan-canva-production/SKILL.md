@@ -18,6 +18,7 @@ Generated designs drift: fonts, spacing and layouts change every time, and the f
    - quote or mock social post card (1080×1350)
    - video cover (1080×1920)
    - story (1080×1920)
+   - YouTube thumbnail, only if they chose YouTube (1280×720)
    Name text boxes by role (HEADLINE, HIGHLIGHT, BODY, CTA) so filling them is unambiguous.
 3. **A photos folder** (for example "Susan Photos") with 30 to 50 real photos: the owner at work, workspace, process, products, everyday life, plus black-and-white versions if the brand uses them.
 4. If the Canva plan supports Brand Templates with data fields, publish the templates that way; autofill is then the cleanest path.

@@ -53,7 +53,7 @@ Ask these in 6 rounds (AskUserQuestion where marked ◆). Then fill every brand 
 7. Your ideal client in one sentence, and their top 3 problems in their own words.
 
 **Round 3: channels and content**
-8. ◆ Which platforms (multi-select), with handles.
+8. ◆ Which platforms (multi-select), with handles. If they pick YouTube, ask the YouTube questions from section 7 as their own message.
 9. ◆ What do you already have? Accounts that are live, photos or videos you can use, Canva, or none of these yet. (Save the answers in `platforms-and-connections.md` and `brand-kit.md`.)
 10. ◆ Which days do you want to post, and how many posts on each? Mark any day "maybe". ◆ Are you happy on camera (yes / sometimes / no)?
 11. ◆ Budget for tools (free only / up to $20 a month / up to $50 a month / more).
@@ -70,7 +70,7 @@ Ask these in 6 rounds (AskUserQuestion where marked ◆). Then fill every brand 
 14. Brand colors and fonts, or "use my Canva Brand Kit", or "none yet".
 15. Claims you must never make, and whether your industry is regulated (finance, health, legal, employment and recruitment, other).
 
-**Quick defaults** (all marked `(default)` in the brand files and listed in `setup-progress.md`): 50/30/20 mix; plan 2 weeks ahead; no promo dates ("none yet" in `year-plan.md`); no follower or revenue target, tracking only whether planned posts go out, unless they gave a number; approval Wednesday, report Friday 09:00, engagement Monday, Tuesday and Thursday; their stated timezone; the owner approves alone; 3 engagement posts per platform per run on the platforms they post on, free methods only; AI imagery for backgrounds and objects only; no scheduler connected yet (manual upload list).
+**Quick defaults** (all marked `(default)` in the brand files and listed in `setup-progress.md`): 50/30/20 mix; plan 2 weeks ahead; social batch day is their first work day; YouTube "none" unless they picked it; no promo dates ("none yet" in `year-plan.md`); no follower or revenue target, tracking only whether planned posts go out, unless they gave a number; approval Wednesday, report Friday 09:00, engagement Monday, Tuesday and Thursday; their stated timezone; the owner approves alone; 3 engagement posts per platform per run on the platforms they post on, free methods only; AI imagery for backgrounds and objects only; no scheduler connected yet (manual upload list).
 
 ## Full setup: the sections
 
@@ -126,6 +126,7 @@ Two rounds at most:
 ### 7. Channels → `brand/platforms-and-connections.md`
 - ◆ Which platforms are you on now, with handles? Which are active or dormant?
 - **How many to post on?** Advise honestly: 2 or 3 done consistently beat 6 done badly. Recommend which, based on the ideal client, the goals and the filming time.
+- **Only if they pick YouTube:** ◆ Long videos, Shorts, or both? How many a month? ◆ Which day will you batch YouTube? It must be a different day from their social batch day, so ask for that day too if you don't have it. Save the answers in `content-pillars.md` and `rhythm.md`. If they don't pick YouTube, write "none" and never bring it up.
 - For each chosen platform: ◆ account type, who holds the login, posts per week, and its job.
 
 ### 8. Voice → `brand/voice.md`
@@ -204,6 +205,7 @@ If they skip this, write "none yet" in every slot and add it to `open-decisions.
 ### 11. Approval and weekly rhythm → `brand/rhythm.md`
 - Your timezone, **and your audience's timezone if it's different** (posts for a US audience from Australia get scheduled for your night).
 - ◆ Which days you work on social media, and days that must stay free.
+- ◆ Which day suits you for filming or making posts in one go (your social batch day)?
 - ◆ Approval day (default Wednesday). Report day and time (default Friday 09:00, report-only). Engagement days (default Monday, Tuesday, Thursday).
 - Who approves: you alone, or someone else too?
 - Preferred posting times, if any (consistency matters far more; Susan learns the best times from results).

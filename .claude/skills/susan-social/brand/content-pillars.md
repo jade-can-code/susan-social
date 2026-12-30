@@ -26,5 +26,8 @@ Filled in by `/susan-setup` (Posting and content).
 |---|---|---|
 | [fill in] | | |
 
+## YouTube
+[fill in] (long, Shorts, both or none, and how many a month)
+
 ## Filming capacity
 [fill in] (example: one 30-minute session a week, comfortable on camera)

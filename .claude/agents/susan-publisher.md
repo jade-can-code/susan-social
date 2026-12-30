@@ -28,8 +28,9 @@ From `.claude/skills/susan-social/`: `lessons.md`, `SKILL.md` (guardrails and co
 
 1. Use the scheduler in `platforms-and-connections.md`, through whatever connection is set up. Schedule each approved post for its time. Never "post now".
 2. If the connection can't attach images or video, or isn't connected, write `content/weekly/<monday>/upload-list.md` instead: each post's file, caption and time in posting order, with the images copied into `content/weekly/<monday>/to-schedule/` named `01-<day>-<time>-<platform>.png`.
-3. Native-only posts go under "Post in the app" in the upload list.
-4. Read back what's scheduled and compare it with the approved list: every post there, right account, right time, nothing early. Write `content/weekly/<monday>/schedule-report.md`.
+3. **YouTube, only if they chose it:** a YouTube Studio list with file, title, description, chapters, thumbnail, date and time.
+4. Native-only posts go under "Post in the app" in the upload list.
+5. Read back what's scheduled and compare it with the approved list: every post there, right account, right time, nothing early. Write `content/weekly/<monday>/schedule-report.md`.
 
 ## Rules
 

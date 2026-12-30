@@ -28,7 +28,9 @@ Built by [The Vine System](https://thevinesystem.com). MIT licensed.
 | `/susan-review` | Your report day. Report-only |
 | `/susan-engage` | Your engagement days. Comment drafts for you to post |
 
-Plus nine skills: `susan-paid-ads-plan`, `susan-ad-math`, `susan-competitor-ads`, `susan-ad-creative-brief`, `susan-landing-page-review`, `susan-ab-test`, `susan-performance-report`, `susan-reel-edit-plan` and `susan-canva-production`.
+Plus ten skills: `susan-paid-ads-plan`, `susan-ad-math`, `susan-competitor-ads`, `susan-ad-creative-brief`, `susan-landing-page-review`, `susan-ab-test`, `susan-performance-report`, `susan-reel-edit-plan`, `susan-canva-production` and `susan-youtube-plan`.
+
+**YouTube is optional.** Pick it in setup and Susan plans long videos, Shorts or both, on their own day. Leave it out and you'll never hear about it.
 
 ## Safety by design
 

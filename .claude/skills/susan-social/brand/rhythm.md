@@ -10,6 +10,8 @@ Filled in by `/susan-setup` (Posting and content, and Approval and weekly rhythm
 - **How far ahead to plan:** [fill in] (default 2 weeks)
 - **Work days for social media:** [fill in]
 - **Free days (no tasks, ever):** [fill in]
+- **Social batch day:** [fill in]
+- **YouTube batch day (or none):** [fill in]
 - **Approval day:** [fill in] (default Wednesday; finishes the week starting the next Monday)
 - **Report day and time:** [fill in] (default Friday 09:00, report-only)
 - **Engagement days:** [fill in] (default Monday, Tuesday, Thursday)
