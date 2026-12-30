@@ -1,6 +1,6 @@
 ---
-description: Susan Social's setup interview. Learns your business, goals, audience, voice, brand, channels, posting rhythm, engagement preferences and what success means to you, then writes your brand files and a personal channel-connection guide. Quick (about 15 minutes) or full (about 45 minutes). Usage /susan-setup [quick | full | section name to redo]
-argument-hint: "[quick | full | section to redo, e.g. channels | voice | success]"
+description: Susan Social's setup interview. Learns your business, goals, audience, voice, founder story, brand, channels, posting rhythm, engagement preferences and what success means to you, then writes your brand files and a personal channel-connection guide. Quick (about 20 minutes) or full (about 50 minutes). Usage /susan-setup [quick | full | section name to redo]
+argument-hint: "[quick | full | section to redo, e.g. channels | voice | story | success]"
 ---
 
 # /susan-setup: The setup interview
@@ -13,8 +13,8 @@ Run this yourself in the main conversation (agents can't ask the user questions)
 
 Open with one short message, then ask with the AskUserQuestion tool:
 
-- **Quick setup (about 15 minutes, recommended for most people):** about 12 core questions. Susan fills everything else with sensible defaults, lists every default for you to review, and you can deepen any section later with `/susan-setup <section>`.
-- **Full setup (about 45 minutes):** all 13 sections, one at a time. Best results from week one.
+- **Quick setup (about 20 minutes, recommended for most people):** about 14 core questions. Susan fills everything else with sensible defaults, lists every default for you to review, and you can deepen any section later with `/susan-setup <section>`.
+- **Full setup (about 50 minutes):** all 14 sections, one at a time. Best results from week one.
 
 Either way: "I save as we go, so you can stop any time and type `/susan-setup` to carry on."
 
@@ -37,7 +37,7 @@ If `setup-progress.md` shows a setup in progress, skip this and continue where t
 
 ## Quick setup
 
-Ask these in 5 rounds (AskUserQuestion where marked ◆). Then fill every brand file: answers first, defaults for the rest, unknowns to open-decisions. Draft the content pillars, KPIs and voice from their answers and show them in the final playback for a yes or a tweak.
+Ask these in 6 rounds (AskUserQuestion where marked ◆). Then fill every brand file: answers first, defaults for the rest, unknowns to open-decisions. Draft the content pillars, KPIs and voice from their answers and show them in the final playback for a yes or a tweak.
 
 **Round 1: business and goals**
 1. In one sentence: "We help ___ get ___ by ___." And the public name to use.
@@ -58,10 +58,14 @@ Ask these in 5 rounds (AskUserQuestion where marked ◆). Then fill every brand 
 **Round 4: voice**
 11. ◆ "Do you have paying clients yet?" Then ask the Path A or Path B questions from section 8 (Voice), word for word, and write the answers into `voice.md` as it says there. ◆ Emoji (none / a few / lots). Skip section 8's other follow-ups: use their answers and defaults.
 
-**Round 5: look and limits**
+**Round 5: founder story (short version)**
 
-12. Brand colors and fonts, or "use my Canva Brand Kit", or "none yet".
-13. Claims you must never make, and whether your industry is regulated (finance, health, legal, employment and recruitment, other).
+12. Ask these from section 9 (Founder story), word for word: question 1, question 2, question 4, and question 5 from their path. If they tell you about a client, ask question 6 too. Then build, check and save the story in `founder-story.md` as section 9 says. They can choose "later": write "none yet" in every slot and tell them `/susan-setup story` picks it up any time.
+
+**Round 6: look and limits**
+
+13. Brand colors and fonts, or "use my Canva Brand Kit", or "none yet".
+14. Claims you must never make, and whether your industry is regulated (finance, health, legal, employment and recruitment, other).
 
 **Quick defaults** (all marked `(default)` in the brand files and listed in `setup-progress.md`): 50/30/20 mix; approval Wednesday, report Friday 09:00, engagement Monday, Tuesday and Thursday; their stated timezone; the owner approves alone; 3 engagement posts per platform per run on the platforms they post on, free methods only; AI imagery for backgrounds and objects only; no scheduler connected yet (manual upload list).
 
@@ -144,32 +148,68 @@ Pull their voice from the transcript: the phrases they repeat, sentence length, 
 
 Show the one line and 3 to 5 signature patterns, and check them with the owner. Suggest adding 10 to 20 more pieces to `brand/voice-samples/` later; it's not needed to start.
 
-### 9. Brand visuals and design → `brand/brand-kit.md`
+### 9. Founder story → `brand/founder-story.md`
+Say first: "This is your story, in your words. There's no right shape for it, and small, ordinary moments work well. Leave out anything you want to keep private."
+
+**Everyone** (two questions at a time):
+1. What was going on in your life or work when you decided to start this?
+2. What happened that made you act? Tell me about that day: where you were, who was there, what was said.
+3. What went differently from what you expected, and what did you do next?
+4. What keeps you doing this work now?
+
+**Path A: has clients** (they answered this in the Voice section). Also ask:
+
+5. Tell me about one client you helped. What was going on for them, what did you do together, and what changed?
+6. ◆ Can we share that? (Yes, with their name / Yes, but anonymous / No, keep it private)
+
+**Path B: no clients yet.** Also ask:
+
+5. What are you testing right now, and who is it for?
+6. What have you learned or changed your mind about so far?
+
+The story ends where they are today. Never imply clients or results they don't have.
+
+**If an answer could be anyone's** ("I wanted to help people"), ask one follow-up: "When did you first notice that? What did you see?" Two follow-ups per story at most.
+
+**Build it from their words:**
+- Use their own sentences and phrases, in the order that suits *their* story. Don't force it into a set shape.
+- Add nothing: no events, feelings, dates, numbers or lessons they didn't mention.
+- Put any linking sentence you wrote in [brackets], so they can keep, change or cut it.
+- **Sameness test:** if another owner in the same field could post a sentence unchanged, swap it for a detail from their answers, or cut it.
+- Never show a sample story, or offer one from another person or brand. If they ask for a story like someone else's, say first: "I can't base it on someone else's story. Yours has to be your own, or it won't be true." Then return to the questions.
+- If they paste a finished story, ask: "Is this yours, and is all of it true?"
+- Check before including health, family, money, faith, or anyone else who appears in it.
+
+**Show the draft and ask:** "Is every line true? Does it sound like you? Is there anything you want out?" Save it only after a yes, without the brackets. A short, true story beats a padded one. Keep anything they want private out of the story and out of their saved answers; under "Keep private", note the topic only.
+
+If they skip this, write "none yet" in every slot and add it to `open-decisions.md`. If they shared a client result, add it to `brand/proof.md` with their answer about sharing.
+
+### 10. Brand visuals and design → `brand/brand-kit.md`
 - Any brand guide? (Ask for the file.) Colors (hex codes), fonts, logo versions.
 - ◆ Canva: free or paid? Is the Canva connector added? A Brand Kit and templates?
 - Photos: real photos of yourself, your work, your products? Roughly how many? Willing to do a photo session?
 - Looks you love and hate (send examples; save them to `brand/visual-examples/`).
 - ◆ AI imagery: allowed for backgrounds or objects? (Susan never makes AI images of real people.)
 
-### 10. Approval and weekly rhythm → `brand/rhythm.md`
+### 11. Approval and weekly rhythm → `brand/rhythm.md`
 - Your timezone, **and your audience's timezone if it's different** (posts for a US audience from Australia get scheduled for your night).
 - ◆ Which days you work on social media, and days that must stay free.
 - ◆ Approval day (default Wednesday). Report day and time (default Friday 09:00, report-only). Engagement days (default Monday, Tuesday, Thursday).
 - Who approves: you alone, or someone else too?
 - Preferred posting times, if any (consistency matters far more; Susan learns the best times from results).
 
-### 11. Scheduling and connections → `brand/platforms-and-connections.md`
+### 12. Scheduling and connections → `brand/platforms-and-connections.md`
 - ◆ Scheduler today (Buffer, Meta Business Suite, Later, Hootsuite, Metricool, native scheduling, none)?
 - ◆ Can Claude read your insights anywhere, or will you share screenshots or exports?
 - Which posts must be posted inside the app itself (trending sounds, platforms the scheduler can't reach)?
 
-### 12. Engagement → `brand/engagement.md`
+### 13. Engagement → `brand/engagement.md`
 - ◆ Help commenting on other people's posts to grow your name? (Yes / no / later.)
 - If yes: whose posts (start from the creators named in the Ideal client section), which region, what size mix, and anyone to avoid.
 - Which platforms, how many posts per run (default 3 to 5), which days, and how much time per run.
 - ◆ OK to use small paid lookups? Budget per run? (Default: free only.)
 
-### 13. Proof and boundaries → `brand/proof.md`
+### 14. Proof and boundaries → `brand/proof.md`
 - Testimonials, client results, numbers, press, credentials, with permission to use them publicly. (Ask for files or links.)
 - Claims you must never make (income, medical, guarantees). Confirm the guarantee wording from the Offers section.
 - ◆ Is your industry regulated (finance, health, legal, employment and recruitment, other)? For recruitment, note anti-discrimination rules: an ideal-client profile (age, family) must never become a job criterion or targeting rule.

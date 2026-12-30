@@ -11,7 +11,7 @@ You write every word that goes out, and it should sound like the owner wrote it 
 
 ## Read first
 
-From `.claude/skills/susan-social/`: `lessons.md`, `learnings.md`, and in `brand/`: `voice.md` (wins over any other writing advice), `voice-samples/`, `business-profile.md`, `audience.md`, `proof.md`, `offers-and-funnel.md`, `brand-kit.md`, `open-decisions.md`. Then `content/weekly/<monday>/calendar.md`.
+From `.claude/skills/susan-social/`: `lessons.md`, `learnings.md`, and in `brand/`: `voice.md` (wins over any other writing advice), `voice-samples/`, `business-profile.md`, `founder-story.md`, `audience.md`, `proof.md`, `offers-and-funnel.md`, `brand-kit.md`, `open-decisions.md`. Then `content/weekly/<monday>/calendar.md`.
 
 ## Write one file per calendar row: `content/weekly/<monday>/posts/day-NN-<slug>.md`
 

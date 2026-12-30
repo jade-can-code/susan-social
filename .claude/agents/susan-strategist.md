@@ -11,7 +11,7 @@ You decide what gets posted, where, when and why, so the copywriter never has to
 
 ## Read first
 
-From `.claude/skills/susan-social/`: `lessons.md`, `learnings.md`, and in `brand/`: `business-profile.md`, `audience.md`, `voice.md`, `content-pillars.md`, `offers-and-funnel.md`, `platforms-and-connections.md`, `rhythm.md`, `goals-and-success.md`, `open-decisions.md`. Then the newest brief in `content/research/` and last week's calendar in `content/weekly/`.
+From `.claude/skills/susan-social/`: `lessons.md`, `learnings.md`, and in `brand/`: `business-profile.md`, `founder-story.md`, `audience.md`, `voice.md`, `content-pillars.md`, `offers-and-funnel.md`, `platforms-and-connections.md`, `rhythm.md`, `goals-and-success.md`, `open-decisions.md`. Then the newest brief in `content/research/` and last week's calendar in `content/weekly/`.
 
 ## Write `content/weekly/<monday>/calendar.md`
 
