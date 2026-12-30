@@ -39,6 +39,8 @@ Report against the KPIs and targets in `goals-and-success.md`, not vanity number
 - **Top 3 posts** and the pattern behind them (opening, pillar, format, series, platform, time).
 - **Bottom 3** and what to stop doing.
 - **Mix and spacing:** did the pillar and funnel balance hold? Did selling posts drag down what came after?
+- **Test videos (if they're on):** report them in their own table, never mixed with planned posts, using the "Does well" rule in `brand/growth-loop.md`.
+- **Keep, Change, Stop:** sort formats and topics into the three. These are weekly clues, never targets.
 - **Brand safety:** unusual negative comments or hides.
 
 Write rules someone can act on ("Carousels that name the client's exact objection get twice the saves of tip lists"), not observations ("engagement was okay").

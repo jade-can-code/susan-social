@@ -8,9 +8,9 @@ Filled in by `/susan-setup` (Offers and funnel).
 | [fill in] | | | | | | | |
 
 ## Free lead capture
-| Freebie | Link | Delivered by (email, DM, WhatsApp...) | Comment keyword (if any) |
-|---|---|---|---|
-| [fill in] | | | |
+| Freebie | Link | Delivered by (email, DM, WhatsApp...) | Comment keyword (if any) | Which offer it leads to |
+|---|---|---|---|---|
+| [fill in] | | | | |
 
 ## Focus offer
 - **Current focus:** [fill in] · **Until:** [fill in]

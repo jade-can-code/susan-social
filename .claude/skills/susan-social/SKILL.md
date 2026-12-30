@@ -18,7 +18,7 @@ Read before writing anything:
 1. `lessons.md` (the user's own corrections; overrides everything)
 2. `learnings.md` for planning, ideas or analytics (what real results say works)
 3. `brand/business-profile.md`, `brand/voice.md` and `ai-words.md`
-4. Then what the task needs: `audience.md` (hooks, ideas, objections, comments), `content-pillars.md` (plans), `offers-and-funnel.md` (CTAs, promotions), `brand-kit.md` (anything visual), `proof.md` (any number, result, credential or quote), `founder-story.md` (anything about the owner, why they started, or the client story), `platforms-and-connections.md` (publishing), `engagement.md` (comments), `goals-and-success.md` (reports, KPIs), `rhythm.md` (days and times), `year-plan.md` (promos and key dates), `open-decisions.md` (don't guess).
+4. Then what the task needs: `audience.md` (hooks, ideas, objections, comments), `content-pillars.md` (plans), `offers-and-funnel.md` (CTAs, promotions), `brand-kit.md` (anything visual), `proof.md` (any number, result, credential or quote), `founder-story.md` (anything about the owner, why they started, or the client story), `platforms-and-connections.md` (publishing), `engagement.md` (comments), `goals-and-success.md` (reports, KPIs), `rhythm.md` (days and times), `year-plan.md` (promos and key dates), `growth-loop.md` (test videos, connected stories, what to repeat), `open-decisions.md` (don't guess).
 5. If `brand/voice-samples/` exists, read some samples and match the person's real phrasing.
 
 **If brand files still contain `[fill in]`, stop and suggest `/susan-setup`.**
@@ -50,7 +50,7 @@ Read before writing anything:
 
 ## Step 3: Present and learn
 
-- **Plain words with the user.** Say "topic", not "pillar". Say "creator list", not "watchlist". Never mention awareness, consideration, conversion, funnel or KPI unless they use the word first. Those labels can stay inside the working files.
+- **Plain words with the user.** Say "topic", not "pillar". Say "test video", not "trial reel", except when naming Instagram's own button. Say "creator list", not "watchlist". Never mention awareness, consideration, conversion, funnel or KPI unless they use the word first. Those labels can stay inside the working files.
 - Show drafts with their platform and format. Keep the other tags (pillar, funnel stage, CTA, KPI) in the files. Give 2 or 3 hook options for important pieces, with your pick marked.
 - End with the one decision the user needs to make, if any.
 - When the user corrects anything, add one dated rule to `lessons.md`: `- YYYY-MM-DD · area · rule (why)`. If it settles an open decision, move the answer into the right brand file. Confirm in one line.

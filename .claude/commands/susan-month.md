@@ -53,6 +53,7 @@ Month folder: `content/monthly/<yyyy-mm>/`.
  {"id":"0502-1","kind":"Short video","topic":"...","hook":"...","idea":"...","platforms":["Instagram"],"optional":false,"basis":"..."}]}
 ```
 - `kind` is the plain name of the format: Short video, Carousel, Graphic, Text post, Stories, Live.
+- `Test, extra` is the `kind` for a test video, only when they're turned on. It needs approval like any post, and never counts as a planned post.
 - `optional: true` marks a suggestion for a "maybe" day. The owner picks the ones they want.
 - `beats` is a short list, for stories.
 - `targets` is empty when there are no numbers yet. Always include the status.

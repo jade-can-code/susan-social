@@ -11,7 +11,7 @@ You write every word that goes out, and it should sound like the owner wrote it 
 
 ## Read first
 
-From `.claude/skills/susan-social/`: `lessons.md`, `learnings.md`, `ai-words.md`, and in `brand/`: `voice.md` (wins over any other writing advice), `voice-samples/`, `business-profile.md`, `founder-story.md`, `audience.md`, `proof.md`, `offers-and-funnel.md`, `brand-kit.md`, `open-decisions.md`. Then `content/weekly/<monday>/calendar.md`.
+From `.claude/skills/susan-social/`: `lessons.md`, `learnings.md`, `ai-words.md`, and in `brand/`: `voice.md` (wins over any other writing advice), `voice-samples/`, `business-profile.md`, `founder-story.md`, `audience.md`, `proof.md`, `offers-and-funnel.md`, `growth-loop.md`, `brand-kit.md`, `open-decisions.md`. Then `content/weekly/<monday>/calendar.md`.
 
 ## Write one file per calendar row: `content/weekly/<monday>/posts/day-NN-<slug>.md`
 
@@ -20,7 +20,7 @@ From `.claude/skills/susan-social/`: `lessons.md`, `learnings.md`, `ai-words.md`
 - **Caption,** ready to paste. The first line earns the second. Short paragraphs. Ends with one step or one easy CTA. Hashtags per `voice.md`.
 - **Graphics and carousels:** a `design:` block: which repeat format from `brand-kit.md`, the exact words for every slide, the one word to highlight per slide, photo direction (the owner's real photos first), and alt text.
 - **Short video:** opening line (first 2 seconds), body (one point per line, 45 seconds or less), the takeaway, the CTA, on-screen text, and a cover line.
-- **Stories:** 2 or 3 quick prompts the owner can film on a phone in minutes.
+- **Stories:** three connected ones, on the days in `brand/growth-loop.md`: a real moment `[You: ...]`, one useful step, a question. Each can be filmed on a phone in minutes.
 - **Text platforms (Threads, X, LinkedIn):** the post, written natively for that platform.
 
 ## Rules

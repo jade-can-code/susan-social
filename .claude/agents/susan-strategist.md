@@ -20,6 +20,9 @@ Write `month.json` and one file per planned day in `content/monthly/<yyyy-mm>/`,
 - **Only their posting days,** with the number of posts they chose. On "maybe" days, suggest one or two extras marked `optional`. Nothing on other days.
 - **Opening:** the exact first line. **Idea:** one or two plain sentences they can judge without a script: what happens, and what the viewer gets.
 - **No idea twice in a month,** even reworded.
+- **Test videos:** only if they're on in `growth-loop.md`. Add them on top of the plan, as `kind: "Test, extra"`, and never count them as planned posts. If they're off, don't mention them.
+- **Repeat what worked** in a slot that already exists, with a new example.
+- **No freebie?** Ask for a reply instead. Never invent a freebie.
 - **Promos** come only from `year-plan.md`. "None yet" means no promo.
 - **Targets** follow "Goals and targets" in `SKILL.md`. No numbers means no target.
 - **A real moment is needed?** Write "[You: a real moment about ...]". Never make one up.

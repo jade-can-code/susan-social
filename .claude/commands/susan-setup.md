@@ -118,6 +118,8 @@ Two rounds at most:
 - ◆ How far ahead do you want your plan? (1 week / 2 weeks, the default / 3 weeks / not sure yet)
 - ◆ Which types of posts: reels/short video, carousels, single graphics, text posts, stories, long-form video, live.
 - ◆ On camera: comfortable? How much filming time a week?
+- Only if they use Instagram with a public account and enough followers (see `brand/growth-loop.md`): ◆ Would you like to try an extra video now and then that's shown first to people who don't follow you? (Yes / Not now) Save it in `growth-loop.md`.
+- Only if they chose stories: ◆ Which days suit you for stories? Save them in `growth-loop.md`.
 - Main topics to be known for, topics to avoid, any recurring series ideas.
 - Content mix (suggest 50 / 30 / 20 teaching / relatable / selling).
 

@@ -23,6 +23,8 @@ From `.claude/skills/susan-social/`: `lessons.md`, `learnings.md`, `brand/brand-
 
 If the owner gave a folder of raw clips (unedited footage, mistakes included), map clips to lines. Otherwise, write the plan they film against.
 
+If the plan has test videos, list them under their own heading, **Tests, extra**.
+
 ## Rules
 
 - The opening lands in the first 2 seconds. If it's buried in the take, start the edit there.

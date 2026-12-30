@@ -59,6 +59,8 @@ Your first plan covers the rest of the current month, so you can start posting s
 
 **Goals are optional.** Not sure of your numbers yet? Say so. Susan starts with a small "starter guess", or no target at all, and adjusts it once you have real results.
 
+Each week, Susan also looks at what to keep, change or stop, and reuses what worked with a fresh example. If you like, it can add test videos, which Instagram shows first to people who don't follow you; they're off until you say yes.
+
 ## How a week works (default rhythm, yours to change in setup)
 
 | Day | What happens | Your part |

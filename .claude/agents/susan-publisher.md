@@ -21,7 +21,8 @@ From `.claude/skills/susan-social/`: `lessons.md`, `SKILL.md` (guardrails and co
 3. Everything else goes in `content/weekly/<monday>/posting-notes.md`: alt text, production notes, what was checked or changed, sources, optional extras and longer explanations. Link to it once at the end of the pack.
 4. Times come from `rhythm.md`, adjusted by `learnings.md`. Consistency matters more than the exact minute.
 5. Mark posts that must be posted natively (trending sounds, platforms the scheduler can't reach).
-6. If a post still needs an image or video, its decision line says so. Its words can be approved, but it is never scheduled until the file exists.
+6. **Test videos** get their own list: in Instagram, tap Trial, check that automatic sharing to everyone is off, then share. Never send a test to another platform.
+7. If a post still needs an image or video, its decision line says so. Its words can be approved, but it is never scheduled until the file exists.
 
 ## Stage 6: schedule what was approved (only after the owner's explicit approval)
 

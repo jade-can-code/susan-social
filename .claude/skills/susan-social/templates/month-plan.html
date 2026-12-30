@@ -59,7 +59,7 @@ const cur=d=>{const c=ch[d.date];return c&&c.choice&&c.round===(d.round||1)?c:nu
 const say=t=>$('status').textContent=t;
 function item(d,i,c,lock){
  const pick=i.optional?`<label class="pick"><input type="checkbox" data-pick="${esc(i.id)}" ${!c?.keep||c.keep.includes(i.id)?'checked':''} ${lock?'disabled':''}> Post this one</label>`:'';
- const sub=[i.optional?'optional':'',i.topic,(i.platforms||[]).join(', ')].filter(Boolean);
+ const sub=[i.optional?'optional':'',i.kind==='Test, extra'?'non-followers first':'',i.topic,(i.platforms||[]).join(', ')].filter(Boolean);
  return `<div class="item"><div class="kind">${esc(i.kind)}${sub.map(x=>`<small>${esc(x)}</small>`).join('')}</div><div><div class="hook">${esc(i.hook)}</div>${i.idea?`<div class="idea">${esc(i.idea)}</div>`:''}${i.beats?`<ul>${i.beats.map(b=>`<li>${esc(b)}</li>`).join('')}</ul>`:''}${pick}</div></div>`}
 function card(s){
  const d=days[s],el=$('d'+s);if(!d||!el)return;
